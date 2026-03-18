@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/zamp-ms-api-gateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/zamp-ms-auth" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/zamp-ms-client" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/zamp-ms-document" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/zamp-ms-property" vcs="Git" />
+  </component>
+</project>

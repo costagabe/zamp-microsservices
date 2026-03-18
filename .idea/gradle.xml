@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/zamp-ms-api-gateway" name="zamp-ms-api-gateway">
+                <projects>
+                  <project path="$PROJECT_DIR$/zamp-ms-api-gateway" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/zamp-ms-auth" name="zamp-ms-auth">
+                <projects>
+                  <project path="$PROJECT_DIR$/zamp-ms-auth" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/zamp-ms-client" name="zamp-ms-client">
+                <projects>
+                  <project path="$PROJECT_DIR$/zamp-ms-client" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/zamp-ms-document" name="zamp-ms-document">
+                <projects>
+                  <project path="$PROJECT_DIR$/zamp-ms-document" />
+                </projects>
+              </build>
+              <build path="$PROJECT_DIR$/zamp-ms-property" name="zamp-ms-property">
+                <projects>
+                  <project path="$PROJECT_DIR$/zamp-ms-property" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="openjdk-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/zamp-ms-api-gateway" />
+            <option value="$PROJECT_DIR$/zamp-ms-auth" />
+            <option value="$PROJECT_DIR$/zamp-ms-client" />
+            <option value="$PROJECT_DIR$/zamp-ms-document" />
+            <option value="$PROJECT_DIR$/zamp-ms-property" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

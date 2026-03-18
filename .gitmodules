@@ -1,0 +1,15 @@
+[submodule "zamp-ms-auth"]
+	path = zamp-ms-auth
+	url = ./zamp-ms-auth
+[submodule "zamp-ms-api-gateway"]
+	path = zamp-ms-api-gateway
+	url = ./zamp-ms-api-gateway
+[submodule "zamp-ms-client"]
+	path = zamp-ms-client
+	url = ./zamp-ms-client
+[submodule "zamp-ms-property"]
+	path = zamp-ms-property
+	url = ./zamp-ms-property
+[submodule "zamp-ms-document"]
+	path = zamp-ms-document
+	url = ./zamp-ms-document
